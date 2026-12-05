@@ -271,3 +271,12 @@ details {
 
 summary { cursor: pointer; font-weight: 500; }
 details p { margin: 8px 0 0; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 36px; }
+  h2 { font-size: 28px; }
+  section { padding: 45px 5%; }
+  .hero { padding: 40px 5% 60px; }
+  .card { width: 100%; }
+  .gallery { grid-template-columns: 1fr; }
+}
