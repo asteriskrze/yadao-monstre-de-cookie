@@ -146,6 +146,13 @@ section { padding: 70px 5%; }
   background: var(--brown);
 }
 
+.outline {
+  background: none;
+  border-color: var(--brown);
+  color: var(--brown);
+}
+
+.outline:hover { color: var(--cream); }
 .strip {
   height: 50px;
   background: var(--sand) url("images/strip.svg") repeat-x left center / 250px 50px;
